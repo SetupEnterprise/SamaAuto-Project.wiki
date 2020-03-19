@@ -26,7 +26,7 @@ L’idée de notre projet est d’offrir aux voyageurs l’opportunité de voyag
 * [Product Backlog](https://docs.google.com/spreadsheets/d/1rxVYBKTzFH3ly7Di3QpTOEhMpT-ySSXbg7uQIaBVExQ/edit#gid=8)
 
 ## Architecture & Design
-* [Architecture Design]()
+* [Architecture Design](https://docs.google.com/document/d/1pUSYgXWnX1yImHeGvVAmUfEeL3y7vgjyCvVNWxAyEmc/edit)
 
 ## Process
 ### Sprint 1
