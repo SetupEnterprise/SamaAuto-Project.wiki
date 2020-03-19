@@ -1,4 +1,3 @@
-https://github.com/SetupEnterprise/SamaAuto-Project/blob/master/Developpement_HTML_CSS.jpg
 ![Slack](https://github.com/MoussaJoe/team4/blob/master/1200px-Slack_logo.svg.png)
 ![HTML-CSS](https://github.com/SetupEnterprise/SamaAuto-Project/blob/master/Developpement_HTML_CSS.jpg)
 ![Sublim text](https://github.com/SetupEnterprise/SamaAuto-Project/blob/master/Sublime_text_logo.png)
