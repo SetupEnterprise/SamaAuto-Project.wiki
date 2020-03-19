@@ -8,10 +8,10 @@ Daily UADB
 </td></tr>
 </table>
 
-![Logo]()
+![Logo](https://github.com/SetupEnterprise/SamaAuto-Project/blob/master/IMG-20180803-WA0001.jpg)
 
 ## App description
-Il s'agit d'une application de partage d'informations entre les délégués de l'UADB (Université Alioune Diop de Bambey) et les étudiants. Elle permettra également aux étudiants de donner leur avis sur certains problèmes de l'université.
+L’idée de notre projet est d’offrir aux voyageurs l’opportunité de voyager en toute sérénité. C’est-à-dire avoir la facilité d’acheter leurs billets, connaître les stationnements des voitures les plus proches. Ainsi pour satisfaire les clients, nous comptons mettre en place une plateforme et une application pour l’achat des billets et la réservation des places. Avec une possibilité d’acheter son ticket de retour avant même le départ.
 
 ## Idea Proposal
 * [idea proposal](https://docs.google.com/document/d/1m_2haB0L12wuhP6ngIzIqJ2nfNLknxBvxIY1PtS3rsE/edit#)
@@ -23,7 +23,7 @@ Il s'agit d'une application de partage d'informations entre les délégués de l
 * 10 Heures / semaine / personne
 
 ## Product Backlog      
-* [Product Backlog](https://docs.google.com/spreadsheets/d/1qLRXZRWVrZbnfcBAlQF8Qa3Gh8f9stdKldIw6d8AbNk/edit#gid=8)
+* [Product Backlog](https://docs.google.com/spreadsheets/d/1rxVYBKTzFH3ly7Di3QpTOEhMpTySSXbg7uQIaBVExQ/edit#gid=8)
 
 ## Architecture & Design
 * [Architecture Design](https://docs.google.com/document/d/1NvzLy96pRVYO6xukx4vHIMw0MSHkEz6QlrxgK0uD5y8/edit)
