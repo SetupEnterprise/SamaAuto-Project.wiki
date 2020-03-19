@@ -1,1 +1,3 @@
-Welcome to the SamaAuto-Project wiki!
+# App Name
+<hr>
+### Sama Auto
