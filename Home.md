@@ -17,10 +17,10 @@ L’idée de notre projet est d’offrir aux voyageurs l’opportunité de voyag
 * [idea proposal](https://docs.google.com/document/d/17N3RtjlUlhPnWOfSji41NHbnvVDrPlliFpOq-mAce1o/edit)
 
 ## Calendar
-* Sprint 1- 20 janvier au 27 janvier 2020
-* Sprint 2- 27 janvier au 03 février 2020
-* Sprint 3- 03 février au 10 février 2020
-* 10 Heures / semaine / personne
+* Sprint 1- 21 Mars au 31 Mars 2020   10 Heures / semaine / personne
+* Sprint 2- 
+* Sprint 3- 
+
 
 ## Product Backlog      
 * [Product Backlog](https://docs.google.com/spreadsheets/d/1rxVYBKTzFH3ly7Di3QpTOEhMpT-ySSXbg7uQIaBVExQ/edit#gid=8)
@@ -31,44 +31,41 @@ L’idée de notre projet est d’offrir aux voyageurs l’opportunité de voyag
 ## Process
 ### Sprint 1
 * Sprint planning <br>
-     **Sprint goal**: US **3** (Inscription utilisateur), **4** (Connexion Utilisateur), **2** (Page d'accueil pour chaque utilisateur)
+     **Sprint goal**:
 * Scrum <br>
   En ligne sur Slack
 * Sprint demo <br>
-   * [apk](https://github.com/MoussaJoe/team4/blob/master/app-debug.apk) <br>
-   * [Video Youtube](https://youtu.be/UyHufPD_R70)
+   * [Video Youtube]()
 * Spring rétrospective <br>
-   * [Rétrospective](https://github.com/MoussaJoe/team4/wiki/Sprint-1---r%C3%A9trospective)
+   * [Rétrospective]()
 
 ### Sprint 2
 * Sprint planning <br>
-   **Sprint goal**: US **5** (Publication d'annonce), **8** (Boite à idée), **9** (Menu restaurant) 
+   **Sprint goal**: 
      
 * Scrum <br>
   En ligne sur Slack
 * Sprint demo <br>
-   * [apk](https://github.com/MoussaJoe/team4/blob/master/app-debug-sprint2.apk)
-   * [video](https://www.youtube.com/watch?v=tOV6-sX8HIw)
+   * [video]()
 * Spring rétrospective <br>
-   * [sprint 2 rétrospective](https://github.com/MoussaJoe/team4/wiki/Sprint-2-r%C3%A9trospective)
+   * [sprint 2 rétrospective](
 
 ### Sprint 3
 
-* **Sprint goal**: US **6** (Voir publication(s)), **7** (Commentaire), **11** (Liste des chambres), **13** (Déconnexion), **14** (Publication d'activités) 
+* **Sprint goal**: 
 * Scrum <br>
   En ligne sur Slack
 * Sprint demo - video and apk (or equivalent)
-   * [apk](https://github.com/MoussaJoe/team4/blob/master/app-debug-Sprint3.apk)
-   * [Video-Sprint3](https://youtu.be/pzmFPFZgZ5U)
+   * [apk]()
+   * [Video-Sprint3]()
 
-* [sprint 3 rétrospective](https://github.com/MoussaJoe/team4/wiki/Sprint-3-r%C3%A9trospective)
-* [Final video](https://www.youtube.com/watch?v=fz4vP96ah7c&feature=youtu.be)
-* [Final apk](https://github.com/MoussaJoe/team4/blob/master/app-debug-final.apk)
+* [sprint 3 rétrospective]()
+* [Final video]()
 
 ## Poster
 
 ## Presentation
-* [présentation finale](https://docs.google.com/presentation/d/1T2vqCykTJq_awUsmEXfPaNONWOHWR_bLBzYHMLaB97M/edit#slide=id.gcb9a0b074_1_0)
+* [présentation finale]()
 
 ## Tools
-* [Tools](https://github.com/MoussaJoe/team4/wiki/Outils)
+* [Tools]()
