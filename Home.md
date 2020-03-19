@@ -14,7 +14,7 @@ Daily UADB
 L’idée de notre projet est d’offrir aux voyageurs l’opportunité de voyager en toute sérénité. C’est-à-dire avoir la facilité d’acheter leurs billets, connaître les stationnements des voitures les plus proches. Ainsi pour satisfaire les clients, nous comptons mettre en place une plateforme et une application pour l’achat des billets et la réservation des places. Avec une possibilité d’acheter son ticket de retour avant même le départ.
 
 ## Idea Proposal
-* [idea proposal](https://docs.google.com/document/d/1m_2haB0L12wuhP6ngIzIqJ2nfNLknxBvxIY1PtS3rsE/edit#)
+* [idea proposal](https://docs.google.com/document/d/17N3RtjlUlhPnWOfSji41NHbnvVDrPlliFpOq-mAce1o/edit)
 
 ## Calendar
 * Sprint 1- 20 janvier au 27 janvier 2020
@@ -26,7 +26,7 @@ L’idée de notre projet est d’offrir aux voyageurs l’opportunité de voyag
 * [Product Backlog](https://docs.google.com/spreadsheets/d/1rxVYBKTzFH3ly7Di3QpTOEhMpT-ySSXbg7uQIaBVExQ/edit#gid=8)
 
 ## Architecture & Design
-* [Architecture Design](https://docs.google.com/document/d/1NvzLy96pRVYO6xukx4vHIMw0MSHkEz6QlrxgK0uD5y8/edit)
+* [Architecture Design]()
 
 ## Process
 ### Sprint 1
